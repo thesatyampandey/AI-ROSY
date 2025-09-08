@@ -1,0 +1,18 @@
+assistant_name: "Rosy"
+wake_word: "hey rosy"
+
+# Safety settings
+confirm_destructive_actions: true
+
+# Application and website allowlists/denylists
+app_allowlist: []
+app_denylist: []
+website_allowlist: []
+website_denylist: []
+
+# Dangerous actions (disabled by default)
+dangerous_actions:
+  shutdown: false
+  restart: false
+
+

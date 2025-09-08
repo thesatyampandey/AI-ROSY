@@ -1,0 +1,11 @@
+pyyaml
+pyttsx3
+SpeechRecognition
+vosk
+pyaudio
+typer
+rich
+google-generativeai
+Flask
+
+
